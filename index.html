@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breakout | Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header><h1>BREAKOUT</h1><p>Clear both levels to win!</p></header>
+    <div class="toolbar">
+      <span id="status" aria-live="polite">Ready to play</span>
+      <span id="score">Score: 0</span>
+      <span id="lives">Lives: 3</span>
+      <span id="level">Level: 1 / 2</span>
+      <div class="buttons">
+        <button id="startButton" type="button">Start Game</button>
+        <button id="pauseButton" type="button" disabled>Pause</button>
+        <button id="muteButton" type="button" aria-pressed="false">Mute Sound</button>
+      </div>
+    </div>
+    <canvas id="game" width="960" height="540" aria-label="Breakout game area"></canvas>
+    <p class="instructions">Move the paddle with your <strong>mouse</strong> or <strong>Left / Right arrows</strong>. <strong>Space</strong>: start / serve / pause / resume. <strong>P</strong>: pause / resume. Catch the ball to protect your three lives!</p>
+  </main>
+</body>
+</html>

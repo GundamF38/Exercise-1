@@ -1,0 +1,18 @@
+:root { color-scheme: dark; font-family: Arial, Helvetica, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top, #223b66, #0c1426 75%); color: #f4f7ff; display: grid; place-items: center; }
+.game-shell { width: min(100%, 1050px); padding: 18px 20px 24px; text-align: center; }
+h1 { margin: 0; letter-spacing: .22em; font-size: clamp(28px, 4vw, 44px); color: #70d8ff; }
+header p { margin: 5px 0 15px; color: #cbd7ee; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; font-weight: bold; flex-wrap: wrap; }
+#status { color: #fcd875; }
+.buttons { display: flex; flex-wrap: wrap; gap: 7px; }
+button { border: 0; border-radius: 9px; background: #55d9b5; color: #092638; padding: 10px 13px; font-size: 14px; font-weight: 700; cursor: pointer; }
+button:hover:not(:disabled) { background: #86f0d1; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+#pauseButton { background: #fcd875; }
+#muteButton { background: #a6c4f3; }
+canvas { display: block; width: 100%; height: auto; border: 2px solid #57749d; border-radius: 12px; background: #101d35; box-shadow: 0 12px 40px #0006; touch-action: none; }
+.instructions { line-height: 1.6; color: #d4e0f5; margin: 14px auto 0; max-width: 850px; }
+@media (max-width: 700px) { .game-shell { padding: 12px 10px; } .toolbar { justify-content: center; font-size: 14px; } .buttons { justify-content: center; } }
